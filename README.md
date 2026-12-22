@@ -92,12 +92,6 @@ npm run dev
 
 Open the local URL provided by Vite in your browser.
 
-## 🔐 Environment Variables
-
-Configure the required environment variables in Backend `.env`.
-
-Never upload your private keys or `.env` file to GitHub.
-
 ## 👨‍💻 Author
 
 **Ankit Maurya**
