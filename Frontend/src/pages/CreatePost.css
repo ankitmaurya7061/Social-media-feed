@@ -1,0 +1,77 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.create-post-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #111827;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.create-post-section h1 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.create-post-section form {
+  width: 100%;
+  max-width: 450px;
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.create-post-section input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: #111827;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.create-post-section input:focus {
+  border-color: #10b981;
+}
+
+.create-post-section input::file-selector-button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.create-post-section button {
+  padding: 14px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.create-post-section button:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
